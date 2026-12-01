@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "saih-shuaib-3",
     "nameEn": "Saih Shuaib 3",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 454,
-      "totalWorthAed": 167569042,
-      "transactionCount": 7,
-      "propertyCount": 7,
-      "firstSaleCount": 5,
-      "meanWorthAed": 23938435,
-      "firstSaleSharePct": 71.4
+      "totalWorthAed": 274149829,
+      "transactionCount": 11,
+      "propertyCount": 11,
+      "firstSaleCount": 9,
+      "meanWorthAed": 24922712,
+      "firstSaleSharePct": 81.8
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 454,
-      "totalWorthAed": 1000000,
+      "totalWorthAed": 15488021.55,
       "transactionCount": 1,
       "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 1000000,
+      "meanWorthAed": 15488022,
       "firstSaleSharePct": 0
     }
   },

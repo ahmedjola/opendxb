@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "wadi-al-safa-7",
     "nameEn": "Wadi Al Safa 7",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 463,
-      "totalWorthAed": 186186623,
-      "transactionCount": 63,
-      "propertyCount": 63,
-      "firstSaleCount": 16,
-      "meanWorthAed": 2955343,
-      "firstSaleSharePct": 25.4
+      "totalWorthAed": 160764159,
+      "transactionCount": 52,
+      "propertyCount": 52,
+      "firstSaleCount": 6,
+      "meanWorthAed": 3091618,
+      "firstSaleSharePct": 11.5
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 463,
-      "totalWorthAed": 215339710,
-      "transactionCount": 57,
-      "propertyCount": 57,
+      "totalWorthAed": 156144440.62,
+      "transactionCount": 58,
+      "propertyCount": 58,
       "firstSaleCount": 0,
-      "meanWorthAed": 3777890,
+      "meanWorthAed": 2692146,
       "firstSaleSharePct": 0
     }
   },

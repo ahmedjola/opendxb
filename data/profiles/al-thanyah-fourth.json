@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-thanyah-fourth",
     "nameEn": "Al Thanyah Fourth",
@@ -61,25 +61,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 352,
-      "totalWorthAed": 199929999,
-      "transactionCount": 28,
-      "propertyCount": 28,
+      "totalWorthAed": 376324999,
+      "transactionCount": 33,
+      "propertyCount": 33,
       "firstSaleCount": 0,
-      "meanWorthAed": 7140357,
+      "meanWorthAed": 11403788,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 352,
-      "totalWorthAed": 327820603,
-      "transactionCount": 53,
-      "propertyCount": 53,
+      "totalWorthAed": 439547378.39,
+      "transactionCount": 55,
+      "propertyCount": 55,
       "firstSaleCount": 0,
-      "meanWorthAed": 6185294,
+      "meanWorthAed": 7991771,
       "firstSaleSharePct": 0
     }
   },

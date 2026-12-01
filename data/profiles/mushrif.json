@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "mushrif",
     "nameEn": "Mushrif",
@@ -57,15 +57,15 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 404,
-      "totalWorthAed": 500000,
-      "transactionCount": 1,
-      "propertyCount": 1,
-      "firstSaleCount": 0,
-      "meanWorthAed": 500000,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 1750000,
+      "transactionCount": 2,
+      "propertyCount": 2,
+      "firstSaleCount": 2,
+      "meanWorthAed": 875000,
+      "firstSaleSharePct": 100
     }
   },
   "sourcesUsed": [

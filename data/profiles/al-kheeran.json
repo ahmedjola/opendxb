@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-kheeran",
     "nameEn": "Al Kheeran",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 437,
-      "totalWorthAed": 13805000,
-      "transactionCount": 5,
-      "propertyCount": 5,
+      "totalWorthAed": 13950000,
+      "transactionCount": 4,
+      "propertyCount": 4,
       "firstSaleCount": 0,
-      "meanWorthAed": 2761000,
+      "meanWorthAed": 3487500,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 437,
-      "totalWorthAed": 43198000,
-      "transactionCount": 10,
-      "propertyCount": 10,
+      "totalWorthAed": 9405000,
+      "transactionCount": 4,
+      "propertyCount": 4,
       "firstSaleCount": 0,
-      "meanWorthAed": 4319800,
+      "meanWorthAed": 2351250,
       "firstSaleSharePct": 0
     }
   },

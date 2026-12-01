@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "muhaisanah-first",
     "nameEn": "Muhaisanah First",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 312,
-      "totalWorthAed": 7395722.5,
-      "transactionCount": 3,
-      "propertyCount": 3,
+      "totalWorthAed": 6949007,
+      "transactionCount": 5,
+      "propertyCount": 5,
       "firstSaleCount": 0,
-      "meanWorthAed": 2465241,
+      "meanWorthAed": 1389801,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 312,
-      "totalWorthAed": 6861780,
-      "transactionCount": 6,
-      "propertyCount": 6,
+      "totalWorthAed": 6752000,
+      "transactionCount": 3,
+      "propertyCount": 3,
       "firstSaleCount": 0,
-      "meanWorthAed": 1143630,
+      "meanWorthAed": 2250667,
       "firstSaleSharePct": 0
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "burj-khalifa",
     "nameEn": "Burj Khalifa",
@@ -62,25 +62,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 390,
-      "totalWorthAed": 745020463.26,
-      "transactionCount": 170,
-      "propertyCount": 170,
-      "firstSaleCount": 13,
-      "meanWorthAed": 4382473,
-      "firstSaleSharePct": 7.6
+      "totalWorthAed": 909282998.83,
+      "transactionCount": 210,
+      "propertyCount": 210,
+      "firstSaleCount": 36,
+      "meanWorthAed": 4329919,
+      "firstSaleSharePct": 17.1
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 390,
-      "totalWorthAed": 435884539,
-      "transactionCount": 92,
-      "propertyCount": 92,
+      "totalWorthAed": 382554273.08,
+      "transactionCount": 113,
+      "propertyCount": 126,
       "firstSaleCount": 0,
-      "meanWorthAed": 4737875,
+      "meanWorthAed": 3385436,
       "firstSaleSharePct": 0
     }
   },

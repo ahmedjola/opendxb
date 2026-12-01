@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "nad-al-sheba-first",
     "nameEn": "Nad Al Sheba First",
@@ -60,26 +60,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 335,
-      "totalWorthAed": 631162775.41,
-      "transactionCount": 197,
-      "propertyCount": 197,
-      "firstSaleCount": 150,
-      "meanWorthAed": 3203872,
-      "firstSaleSharePct": 76.1
+      "totalWorthAed": 1314742147.97,
+      "transactionCount": 259,
+      "propertyCount": 259,
+      "firstSaleCount": 112,
+      "meanWorthAed": 5076225,
+      "firstSaleSharePct": 43.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 335,
-      "totalWorthAed": 565768520.82,
-      "transactionCount": 32,
-      "propertyCount": 322,
-      "firstSaleCount": 141,
-      "meanWorthAed": 17680266,
-      "firstSaleSharePct": 440.6
+      "totalWorthAed": 663626057.29,
+      "transactionCount": 42,
+      "propertyCount": 64,
+      "firstSaleCount": 0,
+      "meanWorthAed": 15800620,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

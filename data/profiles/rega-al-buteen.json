@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "rega-al-buteen",
     "nameEn": "Rega Al Buteen",
@@ -59,10 +59,20 @@
     "byMode": {}
   },
   "marketActivity": {
-    "sales": null,
+    "sales": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 255,
+      "totalWorthAed": 85000000,
+      "transactionCount": 2,
+      "propertyCount": 2,
+      "firstSaleCount": 0,
+      "meanWorthAed": 42500000,
+      "firstSaleSharePct": 0
+    },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 255,
       "totalWorthAed": 170900000,
       "transactionCount": 1,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "jabal-ali-industrial-second",
     "nameEn": "Jabal Ali Industrial Second",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 478,
-      "totalWorthAed": 623751516.37,
-      "transactionCount": 498,
-      "propertyCount": 498,
-      "firstSaleCount": 444,
-      "meanWorthAed": 1252513,
-      "firstSaleSharePct": 89.2
+      "totalWorthAed": 432339826.37,
+      "transactionCount": 308,
+      "propertyCount": 308,
+      "firstSaleCount": 246,
+      "meanWorthAed": 1403701,
+      "firstSaleSharePct": 79.9
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 478,
-      "totalWorthAed": 3124000,
-      "transactionCount": 5,
-      "propertyCount": 5,
+      "totalWorthAed": 1652000,
+      "transactionCount": 4,
+      "propertyCount": 4,
       "firstSaleCount": 0,
-      "meanWorthAed": 624800,
+      "meanWorthAed": 413000,
       "firstSaleSharePct": 0
     }
   },

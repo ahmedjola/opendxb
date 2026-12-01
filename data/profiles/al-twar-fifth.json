@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-twar-fifth",
     "nameEn": "AL TWAR FIFTH",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 357,
-      "totalWorthAed": 3500000,
-      "transactionCount": 1,
-      "propertyCount": 1,
-      "firstSaleCount": 0,
-      "meanWorthAed": 3500000,
-      "firstSaleSharePct": 0
-    },
-    "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 357,
-      "totalWorthAed": 750000,
+      "totalWorthAed": 60000,
       "transactionCount": 1,
       "propertyCount": 1,
       "firstSaleCount": 1,
-      "meanWorthAed": 750000,
+      "meanWorthAed": 60000,
       "firstSaleSharePct": 100
+    },
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 357,
+      "totalWorthAed": 1000000,
+      "transactionCount": 1,
+      "propertyCount": 1,
+      "firstSaleCount": 0,
+      "meanWorthAed": 1000000,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

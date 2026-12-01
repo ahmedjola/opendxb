@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "warsan-fourth",
     "nameEn": "Warsan Fourth",
@@ -59,26 +59,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 483,
-      "totalWorthAed": 164487565.08,
-      "transactionCount": 129,
-      "propertyCount": 129,
-      "firstSaleCount": 103,
-      "meanWorthAed": 1275097,
-      "firstSaleSharePct": 79.8
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 299,
+      "totalWorthAed": 180933269.69,
+      "transactionCount": 149,
+      "propertyCount": 149,
+      "firstSaleCount": 109,
+      "meanWorthAed": 1214317,
+      "firstSaleSharePct": 73.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 299,
-      "totalWorthAed": 84949221.28,
-      "transactionCount": 26,
-      "propertyCount": 26,
-      "firstSaleCount": 3,
-      "meanWorthAed": 3267278,
-      "firstSaleSharePct": 11.5
+      "totalWorthAed": 582093288,
+      "transactionCount": 21,
+      "propertyCount": 21,
+      "firstSaleCount": 0,
+      "meanWorthAed": 27718728,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

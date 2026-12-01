@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-kifaf",
     "nameEn": "Al Kifaf",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 366,
-      "totalWorthAed": 236960275,
-      "transactionCount": 86,
-      "propertyCount": 86,
-      "firstSaleCount": 73,
-      "meanWorthAed": 2755352,
-      "firstSaleSharePct": 84.9
+      "totalWorthAed": 315712143,
+      "transactionCount": 109,
+      "propertyCount": 109,
+      "firstSaleCount": 102,
+      "meanWorthAed": 2896442,
+      "firstSaleSharePct": 93.6
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 366,
-      "totalWorthAed": 21065000,
-      "transactionCount": 10,
-      "propertyCount": 10,
+      "totalWorthAed": 17840017,
+      "transactionCount": 8,
+      "propertyCount": 8,
       "firstSaleCount": 0,
-      "meanWorthAed": 2106500,
+      "meanWorthAed": 2230002,
       "firstSaleSharePct": 0
     }
   },

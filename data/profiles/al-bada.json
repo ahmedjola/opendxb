@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-bada",
     "nameEn": "Al Bada",
@@ -56,17 +56,27 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 276,
-      "totalWorthAed": 25650000,
-      "transactionCount": 3,
-      "propertyCount": 3,
-      "firstSaleCount": 1,
-      "meanWorthAed": 8550000,
-      "firstSaleSharePct": 33.3
+      "totalWorthAed": 6700000,
+      "transactionCount": 2,
+      "propertyCount": 2,
+      "firstSaleCount": 0,
+      "meanWorthAed": 3350000,
+      "firstSaleSharePct": 0
     },
-    "mortgages": null
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 276,
+      "totalWorthAed": 21200000,
+      "transactionCount": 2,
+      "propertyCount": 2,
+      "firstSaleCount": 0,
+      "meanWorthAed": 10600000,
+      "firstSaleSharePct": 0
+    }
   },
   "sourcesUsed": [
     "dld.areawise-sales",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-yufrah-1",
     "nameEn": "Al Yufrah 1",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 469,
-      "totalWorthAed": 1099272093,
-      "transactionCount": 275,
-      "propertyCount": 275,
-      "firstSaleCount": 177,
-      "meanWorthAed": 3997353,
-      "firstSaleSharePct": 64.4
+      "totalWorthAed": 683613037,
+      "transactionCount": 182,
+      "propertyCount": 182,
+      "firstSaleCount": 114,
+      "meanWorthAed": 3756116,
+      "firstSaleSharePct": 62.6
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 469,
-      "totalWorthAed": 135597506,
-      "transactionCount": 58,
-      "propertyCount": 58,
+      "totalWorthAed": 153003436,
+      "transactionCount": 72,
+      "propertyCount": 72,
       "firstSaleCount": 0,
-      "meanWorthAed": 2337888,
+      "meanWorthAed": 2125048,
       "firstSaleSharePct": 0
     }
   },

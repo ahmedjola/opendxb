@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-wasl",
     "nameEn": "Al Wasl",
@@ -59,25 +59,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 364,
-      "totalWorthAed": 378840047.01,
-      "transactionCount": 67,
-      "propertyCount": 67,
-      "firstSaleCount": 26,
-      "meanWorthAed": 5654329,
-      "firstSaleSharePct": 38.8
+      "totalWorthAed": 379936189.19,
+      "transactionCount": 60,
+      "propertyCount": 60,
+      "firstSaleCount": 19,
+      "meanWorthAed": 6332270,
+      "firstSaleSharePct": 31.7
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 364,
-      "totalWorthAed": 128130811,
-      "transactionCount": 57,
-      "propertyCount": 57,
+      "totalWorthAed": 120778920.62,
+      "transactionCount": 51,
+      "propertyCount": 51,
       "firstSaleCount": 0,
-      "meanWorthAed": 2247909,
+      "meanWorthAed": 2368214,
       "firstSaleSharePct": 0
     }
   },

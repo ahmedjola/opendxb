@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-satwa",
     "nameEn": "Al Satwa",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 266,
-      "totalWorthAed": 75610817,
-      "transactionCount": 33,
-      "propertyCount": 33,
-      "firstSaleCount": 22,
-      "meanWorthAed": 2291237,
-      "firstSaleSharePct": 66.7
+      "totalWorthAed": 361143349.5,
+      "transactionCount": 59,
+      "propertyCount": 59,
+      "firstSaleCount": 46,
+      "meanWorthAed": 6121074,
+      "firstSaleSharePct": 78
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 266,
-      "totalWorthAed": 18880000,
-      "transactionCount": 3,
-      "propertyCount": 3,
+      "totalWorthAed": 79279400,
+      "transactionCount": 6,
+      "propertyCount": 6,
       "firstSaleCount": 0,
-      "meanWorthAed": 6293333,
+      "meanWorthAed": 13213233,
       "firstSaleSharePct": 0
     }
   },

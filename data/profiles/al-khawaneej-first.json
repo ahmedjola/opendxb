@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-khawaneej-first",
     "nameEn": "Al Khawaneej First",
@@ -55,17 +55,27 @@
     "byMode": {}
   },
   "marketActivity": {
-    "sales": null,
-    "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+    "sales": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 396,
-      "totalWorthAed": 5873580,
-      "transactionCount": 5,
-      "propertyCount": 5,
+      "totalWorthAed": 28400000,
+      "transactionCount": 2,
+      "propertyCount": 2,
       "firstSaleCount": 0,
-      "meanWorthAed": 1174716,
+      "meanWorthAed": 14200000,
       "firstSaleSharePct": 0
+    },
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 396,
+      "totalWorthAed": 9650000,
+      "transactionCount": 8,
+      "propertyCount": 8,
+      "firstSaleCount": 2,
+      "meanWorthAed": 1206250,
+      "firstSaleSharePct": 25
     }
   },
   "sourcesUsed": [

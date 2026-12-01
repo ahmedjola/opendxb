@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-mizhar-second",
     "nameEn": "Al Mizhar Second",
@@ -55,27 +55,17 @@
     "byMode": {}
   },
   "marketActivity": {
-    "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 394,
-      "totalWorthAed": 11839504,
-      "transactionCount": 2,
-      "propertyCount": 2,
-      "firstSaleCount": 0,
-      "meanWorthAed": 5919752,
-      "firstSaleSharePct": 0
-    },
+    "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 394,
-      "totalWorthAed": 1000000,
+      "totalWorthAed": 750000,
       "transactionCount": 1,
       "propertyCount": 1,
-      "firstSaleCount": 0,
-      "meanWorthAed": 1000000,
-      "firstSaleSharePct": 0
+      "firstSaleCount": 1,
+      "meanWorthAed": 750000,
+      "firstSaleSharePct": 100
     }
   },
   "sourcesUsed": [

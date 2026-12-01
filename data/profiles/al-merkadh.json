@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-merkadh",
     "nameEn": "Al Merkadh",
@@ -64,25 +64,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 412,
-      "totalWorthAed": 569129501.9,
+      "totalWorthAed": 611896150.9,
       "transactionCount": 244,
       "propertyCount": 244,
-      "firstSaleCount": 42,
-      "meanWorthAed": 2332498,
-      "firstSaleSharePct": 17.2
+      "firstSaleCount": 32,
+      "meanWorthAed": 2507771,
+      "firstSaleSharePct": 13.1
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 412,
-      "totalWorthAed": 505189740.55,
-      "transactionCount": 144,
-      "propertyCount": 144,
+      "totalWorthAed": 1100888402,
+      "transactionCount": 132,
+      "propertyCount": 132,
       "firstSaleCount": 0,
-      "meanWorthAed": 3508262,
+      "meanWorthAed": 8340064,
       "firstSaleSharePct": 0
     }
   },

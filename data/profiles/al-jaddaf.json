@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-jaddaf",
     "nameEn": "Al Jaddaf",
@@ -59,25 +59,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 334,
-      "totalWorthAed": 299115531.83,
-      "transactionCount": 195,
-      "propertyCount": 195,
-      "firstSaleCount": 150,
-      "meanWorthAed": 1533926,
-      "firstSaleSharePct": 76.9
+      "totalWorthAed": 580198813.1,
+      "transactionCount": 408,
+      "propertyCount": 408,
+      "firstSaleCount": 360,
+      "meanWorthAed": 1422056,
+      "firstSaleSharePct": 88.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 334,
-      "totalWorthAed": 518221591.34,
-      "transactionCount": 48,
-      "propertyCount": 54,
+      "totalWorthAed": 474305641,
+      "transactionCount": 36,
+      "propertyCount": 36,
       "firstSaleCount": 0,
-      "meanWorthAed": 10796283,
+      "meanWorthAed": 13175157,
       "firstSaleSharePct": 0
     }
   },

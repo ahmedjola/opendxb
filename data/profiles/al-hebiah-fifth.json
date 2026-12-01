@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-hebiah-fifth",
     "nameEn": "Al Hebiah Fifth",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 451,
-      "totalWorthAed": 858676075,
-      "transactionCount": 435,
-      "propertyCount": 435,
-      "firstSaleCount": 309,
-      "meanWorthAed": 1973968,
-      "firstSaleSharePct": 71
+      "totalWorthAed": 743875355,
+      "transactionCount": 439,
+      "propertyCount": 439,
+      "firstSaleCount": 305,
+      "meanWorthAed": 1694477,
+      "firstSaleSharePct": 69.5
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 451,
-      "totalWorthAed": 305450901.86,
-      "transactionCount": 154,
-      "propertyCount": 154,
+      "totalWorthAed": 407664734.48,
+      "transactionCount": 191,
+      "propertyCount": 191,
       "firstSaleCount": 0,
-      "meanWorthAed": 1983447,
+      "meanWorthAed": 2134370,
       "firstSaleSharePct": 0
     }
   },

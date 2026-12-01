@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "madinat-hind-3",
     "nameEn": "Madinat Hind 3",
@@ -57,15 +57,15 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 504,
-      "totalWorthAed": 21021373,
-      "transactionCount": 12,
-      "propertyCount": 12,
-      "firstSaleCount": 0,
-      "meanWorthAed": 1751781,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 22922895,
+      "transactionCount": 14,
+      "propertyCount": 14,
+      "firstSaleCount": 1,
+      "meanWorthAed": 1637350,
+      "firstSaleSharePct": 7.1
     }
   },
   "sourcesUsed": [

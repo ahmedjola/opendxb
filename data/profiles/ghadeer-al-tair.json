@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "ghadeer-al-tair",
     "nameEn": "Ghadeer Al tair",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 340,
-      "totalWorthAed": 157900000,
-      "transactionCount": 6,
-      "propertyCount": 6,
+      "totalWorthAed": 12000000,
+      "transactionCount": 1,
+      "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 26316667,
+      "meanWorthAed": 12000000,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 340,
-      "totalWorthAed": 13745979.14,
+      "totalWorthAed": 21950772,
       "transactionCount": 6,
       "propertyCount": 6,
-      "firstSaleCount": 0,
-      "meanWorthAed": 2290997,
-      "firstSaleSharePct": 0
+      "firstSaleCount": 1,
+      "meanWorthAed": 3658462,
+      "firstSaleSharePct": 16.7
     }
   },
   "sourcesUsed": [

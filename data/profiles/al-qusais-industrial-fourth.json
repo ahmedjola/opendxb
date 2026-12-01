@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
-    "slug": "muhaisanah-third",
-    "nameEn": "Muhaisanah Third",
-    "nameAr": "محيصنه الثالثه",
+    "slug": "al-qusais-industrial-fourth",
+    "nameEn": "Al Qusais Industrial Fourth",
+    "nameAr": "القصيص الصناعيه الرابعه",
     "marketNames": [],
     "marketNamesAr": [],
-    "communityNumber": 311,
+    "communityNumber": 322,
     "sectorNumber": null
   },
   "sales": {
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 311,
-      "totalWorthAed": 4310000,
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 322,
+      "totalWorthAed": 58600000,
       "transactionCount": 1,
       "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 4310000,
+      "meanWorthAed": 58600000,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 311,
-      "totalWorthAed": 4198000,
-      "transactionCount": 2,
-      "propertyCount": 2,
-      "firstSaleCount": 1,
-      "meanWorthAed": 2099000,
-      "firstSaleSharePct": 50
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 322,
+      "totalWorthAed": 37100000,
+      "transactionCount": 1,
+      "propertyCount": 1,
+      "firstSaleCount": 0,
+      "meanWorthAed": 37100000,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

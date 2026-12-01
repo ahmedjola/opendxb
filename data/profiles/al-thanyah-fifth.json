@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-thanyah-fifth",
     "nameEn": "Al Thanyah Fifth",
@@ -62,25 +62,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 350,
-      "totalWorthAed": 837792137.41,
-      "transactionCount": 218,
-      "propertyCount": 218,
-      "firstSaleCount": 54,
-      "meanWorthAed": 3843083,
-      "firstSaleSharePct": 24.8
+      "totalWorthAed": 806395716.67,
+      "transactionCount": 264,
+      "propertyCount": 264,
+      "firstSaleCount": 42,
+      "meanWorthAed": 3054529,
+      "firstSaleSharePct": 15.9
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 350,
-      "totalWorthAed": 331095689.5,
-      "transactionCount": 116,
-      "propertyCount": 117,
+      "totalWorthAed": 505995919.65,
+      "transactionCount": 136,
+      "propertyCount": 145,
       "firstSaleCount": 0,
-      "meanWorthAed": 2854273,
+      "meanWorthAed": 3720558,
       "firstSaleSharePct": 0
     }
   },

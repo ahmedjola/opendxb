@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-thanyah-first",
     "nameEn": "Al Thanyah First",
@@ -63,25 +63,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 443,
-      "totalWorthAed": 621422834.23,
-      "transactionCount": 18,
-      "propertyCount": 18,
-      "firstSaleCount": 4,
-      "meanWorthAed": 34523491,
-      "firstSaleSharePct": 22.2
+      "totalWorthAed": 678750284.07,
+      "transactionCount": 34,
+      "propertyCount": 34,
+      "firstSaleCount": 0,
+      "meanWorthAed": 19963244,
+      "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 443,
-      "totalWorthAed": 10023000,
-      "transactionCount": 6,
-      "propertyCount": 10,
+      "totalWorthAed": 19797000,
+      "transactionCount": 10,
+      "propertyCount": 13,
       "firstSaleCount": 0,
-      "meanWorthAed": 1670500,
+      "meanWorthAed": 1979700,
       "firstSaleSharePct": 0
     }
   },

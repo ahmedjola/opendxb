@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-muteena",
     "nameEn": "Al Muteena",
@@ -56,15 +56,15 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 249,
-      "totalWorthAed": 4173358,
-      "transactionCount": 2,
-      "propertyCount": 2,
-      "firstSaleCount": 0,
-      "meanWorthAed": 2086679,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 33642762,
+      "transactionCount": 3,
+      "propertyCount": 3,
+      "firstSaleCount": 1,
+      "meanWorthAed": 11214254,
+      "firstSaleSharePct": 33.3
     },
     "mortgages": null
   },

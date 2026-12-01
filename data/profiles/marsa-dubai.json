@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "marsa-dubai",
     "nameEn": "Marsa Dubai",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 330,
-      "totalWorthAed": 1800904218.36,
-      "transactionCount": 246,
-      "propertyCount": 246,
-      "firstSaleCount": 27,
-      "meanWorthAed": 7320749,
-      "firstSaleSharePct": 11
+      "totalWorthAed": 1031862982.58,
+      "transactionCount": 274,
+      "propertyCount": 274,
+      "firstSaleCount": 26,
+      "meanWorthAed": 3765923,
+      "firstSaleSharePct": 9.5
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 330,
-      "totalWorthAed": 367978484.3,
-      "transactionCount": 157,
-      "propertyCount": 157,
+      "totalWorthAed": 361899533.7,
+      "transactionCount": 155,
+      "propertyCount": 161,
       "firstSaleCount": 0,
-      "meanWorthAed": 2343812,
+      "meanWorthAed": 2334836,
       "firstSaleSharePct": 0
     }
   },

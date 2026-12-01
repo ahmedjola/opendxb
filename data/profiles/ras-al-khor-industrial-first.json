@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "ras-al-khor-industrial-first",
     "nameEn": "Ras Al Khor Industrial First",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 376,
-      "totalWorthAed": 113671373,
-      "transactionCount": 44,
-      "propertyCount": 44,
-      "firstSaleCount": 22,
-      "meanWorthAed": 2583440,
-      "firstSaleSharePct": 50
+      "totalWorthAed": 85624367.78,
+      "transactionCount": 47,
+      "propertyCount": 47,
+      "firstSaleCount": 36,
+      "meanWorthAed": 1821795,
+      "firstSaleSharePct": 76.6
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 376,
-      "totalWorthAed": 5504093,
+      "totalWorthAed": 5637803,
       "transactionCount": 3,
       "propertyCount": 3,
       "firstSaleCount": 0,
-      "meanWorthAed": 1834698,
+      "meanWorthAed": 1879268,
       "firstSaleSharePct": 0
     }
   },

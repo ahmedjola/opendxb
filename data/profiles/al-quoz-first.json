@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-quoz-first",
     "nameEn": "Al Quoz First",
@@ -61,26 +61,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 338,
-      "totalWorthAed": 13360000,
-      "transactionCount": 3,
-      "propertyCount": 3,
+      "totalWorthAed": 2800000,
+      "transactionCount": 1,
+      "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 4453333,
+      "meanWorthAed": 2800000,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 338,
-      "totalWorthAed": 3000000,
-      "transactionCount": 3,
-      "propertyCount": 3,
-      "firstSaleCount": 0,
-      "meanWorthAed": 1000000,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 12000000,
+      "transactionCount": 5,
+      "propertyCount": 5,
+      "firstSaleCount": 1,
+      "meanWorthAed": 2400000,
+      "firstSaleSharePct": 20
     }
   },
   "sourcesUsed": [

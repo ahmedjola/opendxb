@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-nahda-second",
     "nameEn": "Al Nahda Second",
@@ -55,26 +55,16 @@
     "byMode": {}
   },
   "marketActivity": {
-    "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+    "sales": null,
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 301,
-      "totalWorthAed": 23912905,
+      "totalWorthAed": 33000000,
       "transactionCount": 2,
       "propertyCount": 2,
       "firstSaleCount": 0,
-      "meanWorthAed": 11956453,
-      "firstSaleSharePct": 0
-    },
-    "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 301,
-      "totalWorthAed": 39239200,
-      "transactionCount": 1,
-      "propertyCount": 1,
-      "firstSaleCount": 0,
-      "meanWorthAed": 39239200,
+      "meanWorthAed": 16500000,
       "firstSaleSharePct": 0
     }
   },

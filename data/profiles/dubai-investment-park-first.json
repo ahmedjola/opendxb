@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "dubai-investment-park-first",
     "nameEn": "Dubai Investment Park First",
@@ -61,25 +61,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 458,
-      "totalWorthAed": 407447225.97,
-      "transactionCount": 247,
-      "propertyCount": 247,
-      "firstSaleCount": 226,
-      "meanWorthAed": 1649584,
-      "firstSaleSharePct": 91.5
+      "totalWorthAed": 203213366,
+      "transactionCount": 149,
+      "propertyCount": 149,
+      "firstSaleCount": 136,
+      "meanWorthAed": 1363848,
+      "firstSaleSharePct": 91.3
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 458,
-      "totalWorthAed": 85130843.55,
-      "transactionCount": 16,
-      "propertyCount": 16,
+      "totalWorthAed": 22185000,
+      "transactionCount": 7,
+      "propertyCount": 7,
       "firstSaleCount": 0,
-      "meanWorthAed": 5320678,
+      "meanWorthAed": 3169286,
       "firstSaleSharePct": 0
     }
   },

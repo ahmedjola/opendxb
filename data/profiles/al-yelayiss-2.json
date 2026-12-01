@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-yelayiss-2",
     "nameEn": "Al Yelayiss 2",
@@ -59,25 +59,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 507,
-      "totalWorthAed": 197100864,
-      "transactionCount": 128,
-      "propertyCount": 128,
-      "firstSaleCount": 25,
-      "meanWorthAed": 1539851,
-      "firstSaleSharePct": 19.5
+      "totalWorthAed": 233059572,
+      "transactionCount": 137,
+      "propertyCount": 137,
+      "firstSaleCount": 36,
+      "meanWorthAed": 1701165,
+      "firstSaleSharePct": 26.3
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 507,
-      "totalWorthAed": 148859411.5,
-      "transactionCount": 132,
-      "propertyCount": 132,
+      "totalWorthAed": 182139789.03,
+      "transactionCount": 141,
+      "propertyCount": 141,
       "firstSaleCount": 0,
-      "meanWorthAed": 1127723,
+      "meanWorthAed": 1291772,
       "firstSaleSharePct": 0
     }
   },

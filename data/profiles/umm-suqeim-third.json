@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "umm-suqeim-third",
     "nameEn": "Umm Suqeim Third",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 370,
-      "totalWorthAed": 70195500,
-      "transactionCount": 20,
-      "propertyCount": 20,
-      "firstSaleCount": 1,
-      "meanWorthAed": 3509775,
-      "firstSaleSharePct": 5
+      "totalWorthAed": 90656000,
+      "transactionCount": 28,
+      "propertyCount": 28,
+      "firstSaleCount": 0,
+      "meanWorthAed": 3237714,
+      "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 370,
-      "totalWorthAed": 56811090,
+      "totalWorthAed": 183168326.8,
       "transactionCount": 31,
       "propertyCount": 31,
       "firstSaleCount": 0,
-      "meanWorthAed": 1832616,
+      "meanWorthAed": 5908656,
       "firstSaleSharePct": 0
     }
   },

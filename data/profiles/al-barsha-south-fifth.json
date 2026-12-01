@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barsha-south-fifth",
     "nameEn": "Al Barsha South Fifth",
@@ -61,25 +61,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 442,
-      "totalWorthAed": 314983916.93,
-      "transactionCount": 222,
-      "propertyCount": 222,
-      "firstSaleCount": 123,
-      "meanWorthAed": 1418846,
-      "firstSaleSharePct": 55.4
+      "totalWorthAed": 359971453.14,
+      "transactionCount": 299,
+      "propertyCount": 299,
+      "firstSaleCount": 212,
+      "meanWorthAed": 1203918,
+      "firstSaleSharePct": 70.9
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 442,
-      "totalWorthAed": 68719268,
-      "transactionCount": 53,
-      "propertyCount": 53,
+      "totalWorthAed": 82140295.25,
+      "transactionCount": 59,
+      "propertyCount": 59,
       "firstSaleCount": 0,
-      "meanWorthAed": 1296590,
+      "meanWorthAed": 1392208,
       "firstSaleSharePct": 0
     }
   },

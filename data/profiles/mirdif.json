@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "mirdif",
     "nameEn": "Mirdif",
@@ -58,25 +58,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 232,
-      "totalWorthAed": 173883491.5,
-      "transactionCount": 25,
-      "propertyCount": 25,
-      "firstSaleCount": 8,
-      "meanWorthAed": 6955340,
-      "firstSaleSharePct": 32
+      "totalWorthAed": 81787609.5,
+      "transactionCount": 28,
+      "propertyCount": 28,
+      "firstSaleCount": 5,
+      "meanWorthAed": 2920986,
+      "firstSaleSharePct": 17.9
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 232,
-      "totalWorthAed": 97108180,
-      "transactionCount": 9,
-      "propertyCount": 9,
+      "totalWorthAed": 81960647,
+      "transactionCount": 17,
+      "propertyCount": 17,
       "firstSaleCount": 0,
-      "meanWorthAed": 10789798,
+      "meanWorthAed": 4821215,
       "firstSaleSharePct": 0
     }
   },

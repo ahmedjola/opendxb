@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-hebiah-sixth",
     "nameEn": "Al Hebiah Sixth",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 531,
-      "totalWorthAed": 198819000,
-      "transactionCount": 51,
-      "propertyCount": 51,
-      "firstSaleCount": 1,
-      "meanWorthAed": 3898412,
-      "firstSaleSharePct": 2
+      "totalWorthAed": 210389566,
+      "transactionCount": 54,
+      "propertyCount": 54,
+      "firstSaleCount": 0,
+      "meanWorthAed": 3896103,
+      "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 531,
-      "totalWorthAed": 251602511.56,
-      "transactionCount": 106,
-      "propertyCount": 106,
+      "totalWorthAed": 269473510.7,
+      "transactionCount": 117,
+      "propertyCount": 117,
       "firstSaleCount": 2,
-      "meanWorthAed": 2373609,
-      "firstSaleSharePct": 1.9
+      "meanWorthAed": 2303192,
+      "firstSaleSharePct": 1.7
     }
   },
   "sourcesUsed": [

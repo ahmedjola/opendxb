@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-sufouh-second",
     "nameEn": "Al Sufouh Second",
@@ -62,25 +62,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 371,
-      "totalWorthAed": 87955186.84,
-      "transactionCount": 18,
-      "propertyCount": 18,
-      "firstSaleCount": 7,
-      "meanWorthAed": 4886399,
-      "firstSaleSharePct": 38.9
+      "totalWorthAed": 169011548.56,
+      "transactionCount": 19,
+      "propertyCount": 19,
+      "firstSaleCount": 14,
+      "meanWorthAed": 8895345,
+      "firstSaleSharePct": 73.7
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 371,
-      "totalWorthAed": 138950616,
-      "transactionCount": 2,
-      "propertyCount": 2,
+      "totalWorthAed": 9546400,
+      "transactionCount": 4,
+      "propertyCount": 4,
       "firstSaleCount": 0,
-      "meanWorthAed": 69475308,
+      "meanWorthAed": 2386600,
       "firstSaleSharePct": 0
     }
   },

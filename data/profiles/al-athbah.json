@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-athbah",
     "nameEn": "AL Athbah",
@@ -57,15 +57,15 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 473,
-      "totalWorthAed": 7654323.56,
-      "transactionCount": 5,
-      "propertyCount": 5,
-      "firstSaleCount": 0,
-      "meanWorthAed": 1530865,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 14386640,
+      "transactionCount": 9,
+      "propertyCount": 9,
+      "firstSaleCount": 2,
+      "meanWorthAed": 1598516,
+      "firstSaleSharePct": 22.2
     }
   },
   "sourcesUsed": [

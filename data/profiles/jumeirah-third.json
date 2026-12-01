@@ -1,14 +1,17 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
-    "slug": "al-ras",
-    "nameEn": "Al Ras",
-    "nameAr": "الراس",
+    "slug": "jumeirah-third",
+    "nameEn": "Jumeirah Third",
+    "nameAr": "جميرا الثالثه",
     "marketNames": [
-      "Deira Al Ras"
+      "Jumeirah 3",
+      "Jumeira 3"
     ],
-    "marketNamesAr": [],
-    "communityNumber": 242,
+    "marketNamesAr": [
+      "جميرا الثالثة"
+    ],
+    "communityNumber": 318,
     "sectorNumber": null
   },
   "sales": {
@@ -58,17 +61,27 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 242,
-      "totalWorthAed": 556790.79,
-      "transactionCount": 2,
-      "propertyCount": 2,
-      "firstSaleCount": 0,
-      "meanWorthAed": 278395,
-      "firstSaleSharePct": 0
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 318,
+      "totalWorthAed": 40111403,
+      "transactionCount": 3,
+      "propertyCount": 3,
+      "firstSaleCount": 2,
+      "meanWorthAed": 13370468,
+      "firstSaleSharePct": 66.7
     },
-    "mortgages": null
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 318,
+      "totalWorthAed": 12500000,
+      "transactionCount": 1,
+      "propertyCount": 1,
+      "firstSaleCount": 0,
+      "meanWorthAed": 12500000,
+      "firstSaleSharePct": 0
+    }
   },
   "sourcesUsed": [
     "dld.areawise-sales",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "nadd-hessa",
     "nameEn": "Nadd Hessa",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 484,
-      "totalWorthAed": 125513753.28,
-      "transactionCount": 112,
-      "propertyCount": 112,
-      "firstSaleCount": 25,
-      "meanWorthAed": 1120659,
-      "firstSaleSharePct": 22.3
+      "totalWorthAed": 96475152.97,
+      "transactionCount": 93,
+      "propertyCount": 93,
+      "firstSaleCount": 12,
+      "meanWorthAed": 1037367,
+      "firstSaleSharePct": 12.9
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 484,
-      "totalWorthAed": 168611931.01,
-      "transactionCount": 90,
-      "propertyCount": 93,
+      "totalWorthAed": 405835075.9,
+      "transactionCount": 85,
+      "propertyCount": 233,
       "firstSaleCount": 1,
-      "meanWorthAed": 1873466,
-      "firstSaleSharePct": 1.1
+      "meanWorthAed": 4774530,
+      "firstSaleSharePct": 1.2
     }
   },
   "sourcesUsed": [

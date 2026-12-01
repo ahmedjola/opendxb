@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-hebiah-fourth",
     "nameEn": "Al Hebiah Fourth",
@@ -62,25 +62,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 435,
-      "totalWorthAed": 717640441.75,
-      "transactionCount": 237,
-      "propertyCount": 237,
-      "firstSaleCount": 73,
-      "meanWorthAed": 3028019,
-      "firstSaleSharePct": 30.8
+      "totalWorthAed": 494998829.38,
+      "transactionCount": 204,
+      "propertyCount": 204,
+      "firstSaleCount": 60,
+      "meanWorthAed": 2426465,
+      "firstSaleSharePct": 29.4
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 435,
-      "totalWorthAed": 390581236.5,
-      "transactionCount": 122,
-      "propertyCount": 122,
+      "totalWorthAed": 427056258.2,
+      "transactionCount": 120,
+      "propertyCount": 120,
       "firstSaleCount": 1,
-      "meanWorthAed": 3201486,
+      "meanWorthAed": 3558802,
       "firstSaleSharePct": 0.8
     }
   },

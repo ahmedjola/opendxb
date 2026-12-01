@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "nakhlat-jumeirah",
     "nameEn": "Nakhlat Jumeirah",
@@ -61,25 +61,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 410,
-      "totalWorthAed": 1170942258,
-      "transactionCount": 99,
-      "propertyCount": 99,
-      "firstSaleCount": 6,
-      "meanWorthAed": 11827700,
-      "firstSaleSharePct": 6.1
+      "totalWorthAed": 809307396,
+      "transactionCount": 65,
+      "propertyCount": 65,
+      "firstSaleCount": 4,
+      "meanWorthAed": 12450883,
+      "firstSaleSharePct": 6.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 410,
-      "totalWorthAed": 368148126,
-      "transactionCount": 62,
-      "propertyCount": 62,
+      "totalWorthAed": 1665719104,
+      "transactionCount": 60,
+      "propertyCount": 314,
       "firstSaleCount": 0,
-      "meanWorthAed": 5937873,
+      "meanWorthAed": 27761985,
       "firstSaleSharePct": 0
     }
   },

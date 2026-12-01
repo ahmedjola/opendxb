@@ -1,16 +1,12 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
-    "slug": "al-quoz-industrial-fourth",
-    "nameEn": "Al Quoz Industrial Fourth",
-    "nameAr": "القوز الصناعيه الرابعه",
-    "marketNames": [
-      "Al Quoz Industrial Area 4"
-    ],
-    "marketNamesAr": [
-      "القوز الصناعية الرابعة"
-    ],
-    "communityNumber": 373,
+    "slug": "nad-al-shiba-second",
+    "nameEn": "Nad Al Shiba Second",
+    "nameAr": "ند الشبا الثانيه",
+    "marketNames": [],
+    "marketNamesAr": [],
+    "communityNumber": 336,
     "sectorNumber": null
   },
   "sales": {
@@ -61,14 +57,14 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 373,
-      "totalWorthAed": 8000000,
-      "transactionCount": 1,
-      "propertyCount": 1,
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 336,
+      "totalWorthAed": 10108113,
+      "transactionCount": 3,
+      "propertyCount": 3,
       "firstSaleCount": 0,
-      "meanWorthAed": 8000000,
+      "meanWorthAed": 3369371,
       "firstSaleSharePct": 0
     }
   },

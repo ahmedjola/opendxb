@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-thanyah-third",
     "nameEn": "Al Thanyah Third",
@@ -65,25 +65,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 351,
-      "totalWorthAed": 156318329.65,
-      "transactionCount": 47,
-      "propertyCount": 47,
+      "totalWorthAed": 205462888,
+      "transactionCount": 55,
+      "propertyCount": 55,
       "firstSaleCount": 0,
-      "meanWorthAed": 3325922,
+      "meanWorthAed": 3735689,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 351,
-      "totalWorthAed": 167162514,
-      "transactionCount": 73,
-      "propertyCount": 73,
+      "totalWorthAed": 123551830,
+      "transactionCount": 60,
+      "propertyCount": 60,
       "firstSaleCount": 0,
-      "meanWorthAed": 2289897,
+      "meanWorthAed": 2059197,
       "firstSaleSharePct": 0
     }
   },

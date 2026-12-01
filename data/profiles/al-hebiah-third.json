@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-hebiah-third",
     "nameEn": "Al Hebiah Third",
@@ -61,25 +61,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 523,
-      "totalWorthAed": 312023481,
-      "transactionCount": 158,
-      "propertyCount": 158,
-      "firstSaleCount": 90,
-      "meanWorthAed": 1974832,
-      "firstSaleSharePct": 57
+      "totalWorthAed": 320381585,
+      "transactionCount": 127,
+      "propertyCount": 127,
+      "firstSaleCount": 65,
+      "meanWorthAed": 2522690,
+      "firstSaleSharePct": 51.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 523,
-      "totalWorthAed": 148902120,
-      "transactionCount": 62,
-      "propertyCount": 62,
+      "totalWorthAed": 144558283.94,
+      "transactionCount": 70,
+      "propertyCount": 70,
       "firstSaleCount": 0,
-      "meanWorthAed": 2401647,
+      "meanWorthAed": 2065118,
       "firstSaleSharePct": 0
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barsha-second",
     "nameEn": "Al Barsha Second",
@@ -60,27 +60,17 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 393,
-      "totalWorthAed": 18400000,
-      "transactionCount": 2,
-      "propertyCount": 2,
+      "totalWorthAed": 14500000,
+      "transactionCount": 1,
+      "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 9200000,
+      "meanWorthAed": 14500000,
       "firstSaleSharePct": 0
     },
-    "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 393,
-      "totalWorthAed": 7250000,
-      "transactionCount": 5,
-      "propertyCount": 5,
-      "firstSaleCount": 1,
-      "meanWorthAed": 1450000,
-      "firstSaleSharePct": 20
-    }
+    "mortgages": null
   },
   "sourcesUsed": [
     "dld.areawise-sales",

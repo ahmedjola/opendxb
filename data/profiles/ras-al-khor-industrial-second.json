@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
-    "slug": "muhaisanah-second",
-    "nameEn": "Muhaisanah Second",
-    "nameAr": "محيصنه الثانيه",
+    "slug": "ras-al-khor-industrial-second",
+    "nameEn": "Ras Al Khor Industrial Second",
+    "nameAr": "راس الخور الصناعيه الثانيه",
     "marketNames": [],
     "marketNamesAr": [],
-    "communityNumber": 360,
+    "communityNumber": 319,
     "sectorNumber": null
   },
   "sales": {
@@ -57,14 +57,14 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 360,
-      "totalWorthAed": 7500000,
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 319,
+      "totalWorthAed": 1800000,
       "transactionCount": 1,
       "propertyCount": 1,
       "firstSaleCount": 0,
-      "meanWorthAed": 7500000,
+      "meanWorthAed": 1800000,
       "firstSaleSharePct": 0
     }
   },

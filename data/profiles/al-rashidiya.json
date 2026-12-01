@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-rashidiya",
     "nameEn": "Al Rashidiya",
@@ -56,14 +56,14 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 300,
-      "totalWorthAed": 7440000,
-      "transactionCount": 3,
-      "propertyCount": 3,
+      "totalWorthAed": 21200000,
+      "transactionCount": 7,
+      "propertyCount": 7,
       "firstSaleCount": 0,
-      "meanWorthAed": 2480000,
+      "meanWorthAed": 3028571,
       "firstSaleSharePct": 0
     },
     "mortgages": null

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "madinat-al-mataar",
     "nameEn": "Madinat Al Mataar",
@@ -63,26 +63,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 462,
-      "totalWorthAed": 1120513936.29,
-      "transactionCount": 846,
-      "propertyCount": 846,
-      "firstSaleCount": 613,
-      "meanWorthAed": 1324485,
-      "firstSaleSharePct": 72.5
+      "totalWorthAed": 965210089.88,
+      "transactionCount": 548,
+      "propertyCount": 548,
+      "firstSaleCount": 402,
+      "meanWorthAed": 1761332,
+      "firstSaleSharePct": 73.4
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 462,
-      "totalWorthAed": 285290681.4,
-      "transactionCount": 99,
-      "propertyCount": 127,
+      "totalWorthAed": 384894634,
+      "transactionCount": 91,
+      "propertyCount": 91,
       "firstSaleCount": 1,
-      "meanWorthAed": 2881724,
-      "firstSaleSharePct": 1
+      "meanWorthAed": 4229611,
+      "firstSaleSharePct": 1.1
     }
   },
   "sourcesUsed": [

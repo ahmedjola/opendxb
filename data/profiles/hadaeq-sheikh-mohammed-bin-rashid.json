@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "hadaeq-sheikh-mohammed-bin-rashid",
     "nameEn": "Hadaeq Sheikh Mohammed Bin Rashid",
@@ -61,26 +61,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 482,
-      "totalWorthAed": 1121233807,
-      "transactionCount": 196,
-      "propertyCount": 196,
-      "firstSaleCount": 36,
-      "meanWorthAed": 5720581,
-      "firstSaleSharePct": 18.4
+      "totalWorthAed": 960432783,
+      "transactionCount": 173,
+      "propertyCount": 173,
+      "firstSaleCount": 20,
+      "meanWorthAed": 5551635,
+      "firstSaleSharePct": 11.6
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 482,
-      "totalWorthAed": 477840998.6,
-      "transactionCount": 125,
-      "propertyCount": 125,
-      "firstSaleCount": 0,
-      "meanWorthAed": 3822728,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 1122731758.54,
+      "transactionCount": 145,
+      "propertyCount": 145,
+      "firstSaleCount": 1,
+      "meanWorthAed": 7742978,
+      "firstSaleSharePct": 0.7
     }
   },
   "sourcesUsed": [

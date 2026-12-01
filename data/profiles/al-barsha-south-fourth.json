@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barsha-south-fourth",
     "nameEn": "Al Barsha South Fourth",
@@ -61,26 +61,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 441,
-      "totalWorthAed": 996359258.88,
-      "transactionCount": 850,
-      "propertyCount": 850,
-      "firstSaleCount": 329,
-      "meanWorthAed": 1172187,
-      "firstSaleSharePct": 38.7
+      "totalWorthAed": 1147243895.39,
+      "transactionCount": 839,
+      "propertyCount": 839,
+      "firstSaleCount": 400,
+      "meanWorthAed": 1367394,
+      "firstSaleSharePct": 47.7
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 441,
-      "totalWorthAed": 455210209.24,
-      "transactionCount": 233,
-      "propertyCount": 322,
-      "firstSaleCount": 1,
-      "meanWorthAed": 1953692,
-      "firstSaleSharePct": 0.4
+      "totalWorthAed": 421798897.41,
+      "transactionCount": 240,
+      "propertyCount": 372,
+      "firstSaleCount": 0,
+      "meanWorthAed": 1757495,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

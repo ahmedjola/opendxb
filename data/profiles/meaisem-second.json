@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "meaisem-second",
     "nameEn": "Me'Aisem Second",
@@ -56,25 +56,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 486,
-      "totalWorthAed": 357859645.88,
-      "transactionCount": 16,
-      "propertyCount": 16,
-      "firstSaleCount": 6,
-      "meanWorthAed": 22366228,
-      "firstSaleSharePct": 37.5
+      "totalWorthAed": 217707952.88,
+      "transactionCount": 12,
+      "propertyCount": 12,
+      "firstSaleCount": 5,
+      "meanWorthAed": 18142329,
+      "firstSaleSharePct": 41.7
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 486,
-      "totalWorthAed": 31757800,
-      "transactionCount": 7,
-      "propertyCount": 7,
+      "totalWorthAed": 11383356,
+      "transactionCount": 2,
+      "propertyCount": 2,
       "firstSaleCount": 0,
-      "meanWorthAed": 4536829,
+      "meanWorthAed": 5691678,
       "firstSaleSharePct": 0
     }
   },

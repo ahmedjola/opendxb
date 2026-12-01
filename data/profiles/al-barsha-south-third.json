@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barsha-south-third",
     "nameEn": "Al Barsha South Third",
@@ -61,26 +61,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 409,
-      "totalWorthAed": 294176340.73,
-      "transactionCount": 263,
-      "propertyCount": 263,
-      "firstSaleCount": 142,
-      "meanWorthAed": 1118541,
-      "firstSaleSharePct": 54
+      "totalWorthAed": 222666238.07,
+      "transactionCount": 208,
+      "propertyCount": 208,
+      "firstSaleCount": 93,
+      "meanWorthAed": 1070511,
+      "firstSaleSharePct": 44.7
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 409,
-      "totalWorthAed": 96838318,
-      "transactionCount": 97,
-      "propertyCount": 105,
-      "firstSaleCount": 1,
-      "meanWorthAed": 998333,
-      "firstSaleSharePct": 1
+      "totalWorthAed": 116402003.68,
+      "transactionCount": 95,
+      "propertyCount": 228,
+      "firstSaleCount": 0,
+      "meanWorthAed": 1225284,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

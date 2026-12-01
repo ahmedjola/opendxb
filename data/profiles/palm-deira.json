@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "palm-deira",
     "nameEn": "Palm Deira",
@@ -59,25 +59,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 432,
-      "totalWorthAed": 921424110.92,
-      "transactionCount": 207,
-      "propertyCount": 207,
-      "firstSaleCount": 178,
-      "meanWorthAed": 4451324,
-      "firstSaleSharePct": 86
+      "totalWorthAed": 2931386557.61,
+      "transactionCount": 428,
+      "propertyCount": 428,
+      "firstSaleCount": 399,
+      "meanWorthAed": 6849034,
+      "firstSaleSharePct": 93.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 432,
-      "totalWorthAed": 806354830,
-      "transactionCount": 16,
-      "propertyCount": 16,
+      "totalWorthAed": 130403305,
+      "transactionCount": 11,
+      "propertyCount": 11,
       "firstSaleCount": 0,
-      "meanWorthAed": 50397177,
+      "meanWorthAed": 11854846,
       "firstSaleSharePct": 0
     }
   },

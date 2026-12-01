@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barshaa-south-second",
     "nameEn": "Al Barshaa South Second",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 414,
-      "totalWorthAed": 102193986.56,
-      "transactionCount": 97,
-      "propertyCount": 97,
-      "firstSaleCount": 66,
-      "meanWorthAed": 1053546,
-      "firstSaleSharePct": 68
+      "totalWorthAed": 718204185.23,
+      "transactionCount": 109,
+      "propertyCount": 109,
+      "firstSaleCount": 57,
+      "meanWorthAed": 6589029,
+      "firstSaleSharePct": 52.3
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 414,
-      "totalWorthAed": 40036169,
-      "transactionCount": 37,
-      "propertyCount": 37,
-      "firstSaleCount": 0,
-      "meanWorthAed": 1082059,
-      "firstSaleSharePct": 0
+      "totalWorthAed": 55276906,
+      "transactionCount": 40,
+      "propertyCount": 40,
+      "firstSaleCount": 1,
+      "meanWorthAed": 1381923,
+      "firstSaleSharePct": 2.5
     }
   },
   "sourcesUsed": [

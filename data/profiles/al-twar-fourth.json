@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-twar-fourth",
     "nameEn": "Al Twar Fourth",
@@ -55,27 +55,17 @@
     "byMode": {}
   },
   "marketActivity": {
-    "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 306,
-      "totalWorthAed": 4125000,
-      "transactionCount": 3,
-      "propertyCount": 3,
-      "firstSaleCount": 1,
-      "meanWorthAed": 1375000,
-      "firstSaleSharePct": 33.3
-    },
+    "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 306,
-      "totalWorthAed": 1525000,
-      "transactionCount": 2,
-      "propertyCount": 2,
-      "firstSaleCount": 1,
-      "meanWorthAed": 762500,
-      "firstSaleSharePct": 50
+      "totalWorthAed": 775000,
+      "transactionCount": 1,
+      "propertyCount": 1,
+      "firstSaleCount": 0,
+      "meanWorthAed": 775000,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

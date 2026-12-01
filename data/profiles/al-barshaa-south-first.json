@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-barshaa-south-first",
     "nameEn": "Al Barshaa South First",
@@ -57,14 +57,14 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 415,
-      "totalWorthAed": 8847529,
-      "transactionCount": 6,
-      "propertyCount": 6,
+      "totalWorthAed": 5526276,
+      "transactionCount": 5,
+      "propertyCount": 5,
       "firstSaleCount": 0,
-      "meanWorthAed": 1474588,
+      "meanWorthAed": 1105255,
       "firstSaleSharePct": 0
     }
   },

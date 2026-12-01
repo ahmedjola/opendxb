@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-quoz-fourth",
     "nameEn": "Al Quoz Fourth",
@@ -60,25 +60,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 348,
-      "totalWorthAed": 3140000,
+      "totalWorthAed": 74710000,
       "transactionCount": 4,
       "propertyCount": 4,
       "firstSaleCount": 0,
-      "meanWorthAed": 785000,
+      "meanWorthAed": 18677500,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 348,
-      "totalWorthAed": 1192000,
-      "transactionCount": 2,
-      "propertyCount": 2,
+      "totalWorthAed": 63754000,
+      "transactionCount": 9,
+      "propertyCount": 9,
       "firstSaleCount": 0,
-      "meanWorthAed": 596000,
+      "meanWorthAed": 7083778,
       "firstSaleSharePct": 0
     }
   },

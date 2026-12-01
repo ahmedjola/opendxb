@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "trade-centre-second",
     "nameEn": "Trade Centre Second",
@@ -61,27 +61,17 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 329,
-      "totalWorthAed": 20896000,
+      "totalWorthAed": 65503150,
       "transactionCount": 4,
       "propertyCount": 4,
-      "firstSaleCount": 2,
-      "meanWorthAed": 5224000,
-      "firstSaleSharePct": 50
+      "firstSaleCount": 1,
+      "meanWorthAed": 16375788,
+      "firstSaleSharePct": 25
     },
-    "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
-      "areaId": 329,
-      "totalWorthAed": 7025000,
-      "transactionCount": 3,
-      "propertyCount": 3,
-      "firstSaleCount": 0,
-      "meanWorthAed": 2341667,
-      "firstSaleSharePct": 0
-    }
+    "mortgages": null
   },
   "sourcesUsed": [
     "dld.areawise-sales",

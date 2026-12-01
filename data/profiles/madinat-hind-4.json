@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "madinat-hind-4",
     "nameEn": "Madinat Hind 4",
@@ -56,26 +56,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 505,
-      "totalWorthAed": 249067263,
-      "transactionCount": 127,
-      "propertyCount": 127,
-      "firstSaleCount": 55,
-      "meanWorthAed": 1961160,
-      "firstSaleSharePct": 43.3
+      "totalWorthAed": 248798454.34,
+      "transactionCount": 142,
+      "propertyCount": 142,
+      "firstSaleCount": 54,
+      "meanWorthAed": 1752102,
+      "firstSaleSharePct": 38
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 505,
-      "totalWorthAed": 162361206.01,
-      "transactionCount": 122,
-      "propertyCount": 122,
-      "firstSaleCount": 18,
-      "meanWorthAed": 1330830,
-      "firstSaleSharePct": 14.8
+      "totalWorthAed": 176186159,
+      "transactionCount": 133,
+      "propertyCount": 133,
+      "firstSaleCount": 19,
+      "meanWorthAed": 1324708,
+      "firstSaleSharePct": 14.3
     }
   },
   "sourcesUsed": [

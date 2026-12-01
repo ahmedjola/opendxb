@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "jabal-ali-first",
     "nameEn": "Jabal Ali First",
@@ -62,26 +62,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 445,
-      "totalWorthAed": 944224902.96,
-      "transactionCount": 465,
-      "propertyCount": 465,
-      "firstSaleCount": 255,
-      "meanWorthAed": 2030591,
-      "firstSaleSharePct": 54.8
+      "totalWorthAed": 853540027.62,
+      "transactionCount": 398,
+      "propertyCount": 398,
+      "firstSaleCount": 197,
+      "meanWorthAed": 2144573,
+      "firstSaleSharePct": 49.5
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 445,
-      "totalWorthAed": 553487621.71,
-      "transactionCount": 218,
-      "propertyCount": 339,
-      "firstSaleCount": 17,
-      "meanWorthAed": 2538934,
-      "firstSaleSharePct": 7.8
+      "totalWorthAed": 393517312.33,
+      "transactionCount": 206,
+      "propertyCount": 243,
+      "firstSaleCount": 5,
+      "meanWorthAed": 1910278,
+      "firstSaleSharePct": 2.4
     }
   },
   "sourcesUsed": [

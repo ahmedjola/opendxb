@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "business-bay",
     "nameEn": "Business Bay",
@@ -60,26 +60,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 526,
-      "totalWorthAed": 1762367476.21,
-      "transactionCount": 458,
-      "propertyCount": 458,
-      "firstSaleCount": 115,
-      "meanWorthAed": 3847964,
-      "firstSaleSharePct": 25.1
+      "totalWorthAed": 2009360975.08,
+      "transactionCount": 598,
+      "propertyCount": 598,
+      "firstSaleCount": 170,
+      "meanWorthAed": 3360135,
+      "firstSaleSharePct": 28.4
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 526,
-      "totalWorthAed": 328410981.19,
-      "transactionCount": 191,
-      "propertyCount": 192,
-      "firstSaleCount": 1,
-      "meanWorthAed": 1719429,
-      "firstSaleSharePct": 0.5
+      "totalWorthAed": 402282595.22,
+      "transactionCount": 192,
+      "propertyCount": 222,
+      "firstSaleCount": 0,
+      "meanWorthAed": 2095222,
+      "firstSaleSharePct": 0
     }
   },
   "sourcesUsed": [

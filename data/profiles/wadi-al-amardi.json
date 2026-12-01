@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "wadi-al-amardi",
     "nameEn": "Wadi Al Amardi",
@@ -57,14 +57,14 @@
   "marketActivity": {
     "sales": null,
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 401,
-      "totalWorthAed": 10205500,
-      "transactionCount": 9,
-      "propertyCount": 9,
-      "firstSaleCount": 3,
-      "meanWorthAed": 1133944,
+      "totalWorthAed": 6800000,
+      "transactionCount": 6,
+      "propertyCount": 6,
+      "firstSaleCount": 2,
+      "meanWorthAed": 1133333,
       "firstSaleSharePct": 33.3
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "zaabeel-second",
     "nameEn": "Zaabeel Second",
@@ -62,25 +62,25 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 332,
-      "totalWorthAed": 121669050,
-      "transactionCount": 28,
-      "propertyCount": 28,
-      "firstSaleCount": 12,
-      "meanWorthAed": 4345323,
-      "firstSaleSharePct": 42.9
+      "totalWorthAed": 68182340,
+      "transactionCount": 17,
+      "propertyCount": 17,
+      "firstSaleCount": 7,
+      "meanWorthAed": 4010726,
+      "firstSaleSharePct": 41.2
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 332,
-      "totalWorthAed": 40901567,
-      "transactionCount": 16,
-      "propertyCount": 16,
+      "totalWorthAed": 946358477,
+      "transactionCount": 8,
+      "propertyCount": 8,
       "firstSaleCount": 0,
-      "meanWorthAed": 2556348,
+      "meanWorthAed": 118294810,
       "firstSaleSharePct": 0
     }
   },

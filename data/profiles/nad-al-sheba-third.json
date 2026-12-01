@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "nad-al-sheba-third",
     "nameEn": "Nad Al Sheba Third",
@@ -62,26 +62,26 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 337,
-      "totalWorthAed": 5400000,
-      "transactionCount": 1,
-      "propertyCount": 1,
+      "totalWorthAed": 14600000,
+      "transactionCount": 3,
+      "propertyCount": 3,
       "firstSaleCount": 0,
-      "meanWorthAed": 5400000,
+      "meanWorthAed": 4866667,
       "firstSaleSharePct": 0
     },
     "mortgages": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 337,
-      "totalWorthAed": 134234695.27,
-      "transactionCount": 66,
-      "propertyCount": 66,
+      "totalWorthAed": 29284760,
+      "transactionCount": 13,
+      "propertyCount": 13,
       "firstSaleCount": 1,
-      "meanWorthAed": 2033859,
-      "firstSaleSharePct": 1.5
+      "meanWorthAed": 2252674,
+      "firstSaleSharePct": 7.7
     }
   },
   "sourcesUsed": [

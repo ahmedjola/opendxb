@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:01.840Z",
+  "generatedAt": "2026-12-01T11:37:46.845Z",
   "community": {
     "slug": "al-rowaiyah-first",
     "nameEn": "Al Rowaiyah First",
@@ -56,17 +56,27 @@
   },
   "marketActivity": {
     "sales": {
-      "periodFrom": "2026-10-01",
-      "periodTo": "2026-10-31",
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
       "areaId": 492,
-      "totalWorthAed": 3186266956.48,
-      "transactionCount": 645,
-      "propertyCount": 645,
-      "firstSaleCount": 560,
-      "meanWorthAed": 4939949,
-      "firstSaleSharePct": 86.8
+      "totalWorthAed": 300416475.34,
+      "transactionCount": 64,
+      "propertyCount": 64,
+      "firstSaleCount": 8,
+      "meanWorthAed": 4694007,
+      "firstSaleSharePct": 12.5
     },
-    "mortgages": null
+    "mortgages": {
+      "periodFrom": "2026-11-01",
+      "periodTo": "2026-11-30",
+      "areaId": 492,
+      "totalWorthAed": 60960000,
+      "transactionCount": 1,
+      "propertyCount": 1,
+      "firstSaleCount": 0,
+      "meanWorthAed": 60960000,
+      "firstSaleSharePct": 0
+    }
   },
   "sourcesUsed": [
     "dld.areawise-sales",
