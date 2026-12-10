@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:32:53.734Z",
+  "generatedAt": "2026-12-10T11:10:06.084Z",
   "community": {
     "slug": "al-barshaa-south-second",
     "nameEn": "Al Barshaa South Second",
@@ -59,12 +59,12 @@
       "periodFrom": "2026-11-01",
       "periodTo": "2026-11-30",
       "areaId": 414,
-      "totalWorthAed": 718204185.23,
-      "transactionCount": 109,
-      "propertyCount": 109,
-      "firstSaleCount": 57,
-      "meanWorthAed": 6589029,
-      "firstSaleSharePct": 52.3
+      "totalWorthAed": 717250021.43,
+      "transactionCount": 108,
+      "propertyCount": 108,
+      "firstSaleCount": 56,
+      "meanWorthAed": 6641204,
+      "firstSaleSharePct": 51.9
     },
     "mortgages": {
       "periodFrom": "2026-11-01",
