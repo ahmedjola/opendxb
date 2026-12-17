@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:07:36.323Z",
+  "generatedAt": "2026-12-17T03:06:15.221Z",
   "community": {
     "slug": "wadi-al-safa-3",
     "nameEn": "Wadi Al Safa 3",
@@ -73,9 +73,9 @@
       "totalWorthAed": 754282707.5,
       "transactionCount": 142,
       "propertyCount": 210,
-      "firstSaleCount": 10,
+      "firstSaleCount": 9,
       "meanWorthAed": 5311850,
-      "firstSaleSharePct": 7
+      "firstSaleSharePct": 6.3
     }
   },
   "sourcesUsed": [
