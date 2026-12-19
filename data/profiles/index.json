@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T01:59:38.038Z",
+  "generatedAt": "2026-12-19T01:56:59.585Z",
   "communityCount": 135,
   "provenance": {
     "dld.areawise-mortgage": {
       "sourceId": "dld.areawise-mortgage",
       "authority": "DLD",
-      "ingestedAt": "2026-12-18T01:59:37.978Z",
+      "ingestedAt": "2026-12-19T01:56:59.510Z",
       "recordCount": 116,
       "endpoint": "https://gateway.dubailand.gov.ae/areawise/transaction/mortgage",
       "license": "Dubai Open Data Licence (Dubai Data Law No. 26 of 2015)"
@@ -13,7 +13,7 @@
     "dld.areawise-sales": {
       "sourceId": "dld.areawise-sales",
       "authority": "DLD",
-      "ingestedAt": "2026-12-18T01:59:35.957Z",
+      "ingestedAt": "2026-12-19T01:56:57.258Z",
       "recordCount": 117,
       "endpoint": "https://gateway.dubailand.gov.ae/areawise/transaction/sales",
       "license": "Dubai Open Data Licence (Dubai Data Law No. 26 of 2015)"
